@@ -15,14 +15,14 @@
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.release>25</maven.compiler.release>
-        <azure.storage.blob.version>12.37.2</azure.storage.blob.version>
-        <jackson.version>2.23.0</jackson.version>
+        <azure.storage.blob.version>12.37.3</azure.storage.blob.version>
+        <jackson.version>2.23.1</jackson.version>
         <netty.version>4.2.22.Final</netty.version>
         <junit.version>4.13.2</junit.version>
         <mockito.version>5.25.0</mockito.version>
         <maven.resources.plugin.version>3.5.0</maven.resources.plugin.version>
         <maven.compiler.plugin.version>3.16.0</maven.compiler.plugin.version>
-        <maven.surefire.plugin.version>3.6.1</maven.surefire.plugin.version>
+        <maven.surefire.plugin.version>3.7.0</maven.surefire.plugin.version>
         <maven.jar.plugin.version>3.5.1</maven.jar.plugin.version>
         <maven.clean.plugin.version>3.5.0</maven.clean.plugin.version>
         <maven.install.plugin.version>3.2.0</maven.install.plugin.version>
